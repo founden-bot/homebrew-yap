@@ -12,7 +12,7 @@ brew install --cask founden-bot/yap/yap
 
 Hold the Fn key, speak, let go: the text appears where your cursor is, in any app (Slack, Mail, Cursor, Claude Code, your terminal, Google Docs). Speech recognition runs on your Mac with NVIDIA's Parakeet model, so your voice never leaves the computer and it keeps working offline.
 
-- **Apple Silicon Mac, macOS 13 or later.** The cask installs the same notarized build as the [download page](https://yapapp.cc/download) and always fetches the current release.
+- **Apple Silicon Mac, macOS 13 or later.** The cask installs the same notarized build as the [download page](https://yapapp.cc/download); a job in this repository follows each new release within hours.
 - **Updates itself.** Yap installs its own updates, so `brew upgrade` has nothing to do for it (`auto_updates true`).
 - **25 languages**, custom words for names and jargon (Words), hands-free mode (hold Fn, press Space).
 
@@ -38,5 +38,5 @@ brew uninstall --zap --cask yap    # also removes your settings, history and dow
 
 ## Notes
 
-- The cask downloads from `https://yapapp.cc/api/desktop/download`, which redirects to the current notarized release on yapapp.cc. The CI in this repository installs the cask on a clean Apple Silicon runner on every change and checks the app's notarization.
+- The cask downloads the notarized release from yapapp.cc and checks its SHA-256. The CI in this repository installs the cask on a clean Apple Silicon runner on every change and checks the app's notarization.
 - Yap is made by O-mega Enterprise Inc. Questions: [yapapp.cc/support](https://yapapp.cc/support).
