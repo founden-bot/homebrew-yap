@@ -13,6 +13,7 @@ jobs:
       - name: Tap this repository
         run: |
           brew tap founden-bot/yap "$GITHUB_WORKSPACE"
+          brew trust --cask founden-bot/yap/yap
       - name: Style and audit
         run: |
           brew style --cask founden-bot/yap/yap

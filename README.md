@@ -1,10 +1,14 @@
 # Yap for Homebrew
 
-Install [Yap](https://yapapp.cc/mac), the private dictation app for Mac, with one command:
+Install [Yap](https://yapapp.cc/mac), the private dictation app for Mac:
 
 ```sh
+brew tap founden-bot/yap
+brew trust --cask founden-bot/yap/yap
 brew install --cask founden-bot/yap/yap
 ```
+
+(Recent Homebrew versions load casks from taps outside Homebrew only after you trust them, which is the second line.)
 
 Hold the Fn key, speak, let go: the text appears where your cursor is, in any app (Slack, Mail, Cursor, Claude Code, your terminal, Google Docs). Speech recognition runs on your Mac with NVIDIA's Parakeet model, so your voice never leaves the computer and it keeps working offline.
 
